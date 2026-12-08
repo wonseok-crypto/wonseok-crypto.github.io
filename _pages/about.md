@@ -28,9 +28,13 @@ I lead the Cryptology and Information Security Lab at DGIST. Our research focuse
 
 
 
-**Visits and Internships.** I am happy to host visitors at DGIST, from students to senior researchers, for stays of a few days to several months. If you are a prospective student with a strong *math/theoretical CS* background, I recommend starting with an undergraduate internship before applying to graduate school.
+**Visits and Internships.** I am happy to host visitors at DGIST, from students to senior researchers, for stays of a few days to several months. If you are a prospective student with a strong *math/theoretical CS* background, I recommend starting with an undergraduate internship before applying to graduate school. 
 
+For prospective interns: If you are an international undergraduate, please apply to the [official research internship program](https://www.dgist.ac.kr/prog/intrlInternPrgrm/en_college/sub06_02/main.do). If you are domestic undergraduates, please contact me via email.
+
+<!--
 **Post-Doc Opening.** There is one postdoctoral position available supported by the AI Star Fellowship project. The successful candidate will work on topics in AI security and privacy and collaborate with other faculty members in the project. Candidates must have publications at top cryptography or security venues (CRYPTO, EUROCRYPT, ASIACRYPT, CCS, IEEE S&P, USENIX Security). We may also consider exceptional candidates with publications on relevant topics at top AI venues.
+-->
 
 Latest News
 ------
@@ -89,6 +93,7 @@ Professional Activities
 **Organizer**
   - [Online GAPS](https://gapsworkshop.github.io/online/)
   - DGIST Crypto Summer Camp
+  - [FHE School 2027](https://www.dgist.ac.kr/prog/intrlInternPrgrm/en_college/sub06_02/main.do)
 
 **Program Committee**
   - FSE 2024-2027
@@ -142,16 +147,19 @@ Teaching and Advising
   - DGIST CSE405 Computer Security (2026 Spring)
   - DGIST CSE301 Computer Algorithms (2025 Fall)
 
-**Post-Docs** 
-  - Mincheol Son (formerly a PhD student at KAIST, co-supervised with Prof. Youngsik Kim)
-  - Sunyeop Kim (starting in December, co-supervised with Prof. Youngsik Kim)
-  - Abishanka Saha (starting in January)
+**Postdocs (co-supervised with Prof. Youngsik Kim through InnoCORE Fellowship)** 
+  - Mincheol Son (formerly a PhD student at KAIST)
+  - Sunyeop Kim (starting in December)
+  - Abishanka Saha (starting in February)
 
 **PhD Students**
   - Wookjin Choi (formerly an assistant professor at Kyoto University)
 
 **Co-supervised PhD Students**
   - Won Kim (Korea University; co-supervised with Prof. Changmin Lee)
+
+**Visitors**
+  - Yevgeniy Dodis (2/DEC/2027 - 11/DEC/2027)
 
 
 Publication List
@@ -190,4 +198,4 @@ Publication List
 
 
 
-Last Update: 17/NOV/2026
+Last Update: 8/DEC/2026
