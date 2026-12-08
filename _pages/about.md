@@ -32,12 +32,18 @@ I lead the Cryptology and Information Security Lab at DGIST. Our research focuse
 
 For prospective interns: If you are an international undergraduate, please apply to the [official research internship program](https://www.dgist.ac.kr/prog/intrlInternPrgrm/en_college/sub06_02/main.do). If you are domestic undergraduates, please contact me via email.
 
+
+**[FHE School](https://desilo.github.io/fhe-school-2027/).** Ilaria Chillotti, Damien Ligier (researchers at DESILO), and I are organizing FHE School for the coming spring, tentatively at 17th–21st, May. Nothing is decided yet, but we are applying for official support from IACR and looking for sponsors. Please keep your eye open for more updates.
+
 <!--
 **Post-Doc Opening.** There is one postdoctoral position available supported by the AI Star Fellowship project. The successful candidate will work on topics in AI security and privacy and collaborate with other faculty members in the project. Candidates must have publications at top cryptography or security venues (CRYPTO, EUROCRYPT, ASIACRYPT, CCS, IEEE S&P, USENIX Security). We may also consider exceptional candidates with publications on relevant topics at top AI venues.
 -->
 
 Latest News
 ------
+
+
+(Dec. 2026) We are happy to have our first research visitor, Yevgeniy Dodis! He gave really interesting and inspiring talks during visiting us.
 
 (Nov. 2026) Our paper on tweakable involution ciphers, co-authored with Avijit, Ritam, Bishwajit, Jérôme, and Yaobin, was accepted at AsiaCCS 2027.
 
