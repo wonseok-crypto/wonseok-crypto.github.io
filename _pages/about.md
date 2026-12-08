@@ -30,8 +30,8 @@ I lead the Cryptology and Information Security Lab at DGIST. Our research focuse
 
 **Visits and Internships.** I am happy to host visitors at DGIST, from students to senior researchers, for stays of a few days to several months. If you are a prospective student with a strong *math/theoretical CS* background, I recommend starting with an undergraduate internship before applying to graduate school. 
 
-For prospective interns: If you are an international undergraduate, please apply to the [official research internship program](https://www.dgist.ac.kr/prog/intrlInternPrgrm/en_college/sub06_02/main.do). If you are domestic undergraduates, please contact me via email.
-
+For prospective interns:  If you are a domestic undergraduate, please contact me via email.
+If you are an international undergraduate, please apply to the official DGIST [research internship program](https://www.dgist.ac.kr/prog/intrlInternPrgrm/en_college/sub06_02/main.do).
 
 **[FHE School](https://desilo.github.io/fhe-school-2027/).** Ilaria Chillotti, Damien Ligier (researchers at DESILO), and I are organizing FHE School for the coming spring, tentatively at 17th–21st, May. Nothing is decided yet, but we are applying for official support from IACR and looking for sponsors. Please keep your eye open for more updates.
 
